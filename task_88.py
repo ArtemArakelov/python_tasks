@@ -1,6 +1,5 @@
 class Solution:
     def merge(self, nums1: list[int], m: int, nums2: list[int], n: int) -> None:
-        """Объединить два отсортированных массива в первом, используя его свободный хвост."""
         while n:
             n -= 1
             value = nums2[n]

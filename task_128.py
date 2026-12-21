@@ -1,6 +1,5 @@
 class Solution:
     def longestConsecutive(self, nums: list[int]) -> int:
-        """Найти длину самой длинной цепочки последовательных целых без сортировки."""
         pool = set(nums)
         best = 0
         while pool:

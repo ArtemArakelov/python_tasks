@@ -1,6 +1,5 @@
 class Solution:
     def removeDuplicates(self, nums: list[int]) -> int:
-        """Сжать отсортированный массив на месте и вернуть длину префикса без повторов."""
         from itertools import groupby
 
         size = 0

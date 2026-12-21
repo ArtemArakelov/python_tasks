@@ -1,6 +1,5 @@
 class Solution:
     def isHappy(self, n: int) -> bool:
-        """Проверить, приведёт ли повторение суммы квадратов цифр к единице."""
         def step(x):
             total = 0
             while x:

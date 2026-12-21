@@ -1,6 +1,5 @@
 class Solution:
     def threeSum(self, nums: list[int]) -> list[list[int]]:
-        """Вернуть все уникальные тройки чисел с суммой ноль."""
         from collections import Counter
 
         freq = Counter(nums)

@@ -1,6 +1,5 @@
 class Solution:
     def topKFrequent(self, nums: list[int], k: int) -> list[int]:
-        """Вернуть k наиболее частых значений массива."""
         from collections import Counter, defaultdict
 
         by_count = defaultdict(list)

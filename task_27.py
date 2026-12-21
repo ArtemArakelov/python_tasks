@@ -1,6 +1,5 @@
 class Solution:
     def removeElement(self, nums: list[int], val: int) -> int:
-        """Убрать все вхождения val на месте и вернуть число оставшихся элементов. Порядок свободный."""
         end = len(nums)
         cursor = 0
         while cursor < end:
